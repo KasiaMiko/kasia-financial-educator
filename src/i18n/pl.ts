@@ -58,58 +58,99 @@ export const pl = {
   },
 
   home: {
+    // 1. Obietnica
     eyebrow: 'Edukatorka finansowa · Prelegentka',
-    titleLine1: 'Cześć, jestem Kasia.',
-    titleLine2: 'Twoja Finansowa Bestie.',
+    title: 'O finansach w przystępnej formie',
     intro:
-      'Pomagam młodym kobietom czuć się pewnie i spokojnie w sprawach pieniędzy — poprzez wystąpienia, warsztaty i szczere rozmowy o edukacji finansowej.',
-    invite: 'Zaproś mnie na wystąpienie',
-    moreAboutMe: 'Więcej o mnie',
-    aboutTitle: 'O mnie',
-    aboutP1Before:
-      'Jestem edukatorką finansową i prelegentką, w sieci znaną jako ',
-    aboutP1Highlight: 'Finansowa Bestie',
-    aboutP1After:
-      ' — przyjaciółka, która mówi o pieniądzach tak, jak nikt nie mówił z nami w szkole: otwarcie, prosto i bez oceniania.',
-    aboutP2:
-      'Wierzę, że niezależność finansowa zaczyna się od wiedzy. Moją misją jest dać młodym kobietom narzędzia do budżetowania, oszczędzania, inwestowania i podejmowania decyzji, które pasują do życia, jakiego pragną.',
-    readMoreAboutMe: 'Przeczytaj więcej o mnie',
-    offersEyebrow: 'Otwarta na współpracę',
-    offersTitle: 'Edukujmy młode kobiety o pieniądzach — razem.',
-    offers: [
+      'Pomagam młodym kobietom czuć się pewnie i spokojnie w sprawach pieniędzy. Tłumaczę pieniądze tak, jak zrobiłaby to starsza koleżanka, żebyś wiedziała, co robić z wypłatą, oszczędnościami i kolejną podwyżką.',
+    invite: 'Zaproś mnie',
+    toolsButton: 'Darmowe narzędzia',
+
+    // 2. Dla kogo
+    audienceTitle: 'Dla kogo jestem',
+    audienceIntro:
+      'Dla kobiet, które dobrze radzą sobie w pracy i w życiu, a w sprawach pieniędzy wolałyby wreszcie poczuć grunt pod nogami.',
+    audience: [
+      'Zarabiasz coraz więcej, a na koncie wcale tego nie widać.',
+      'Odkładasz, ale nie wiesz, czy to wystarczy i co dalej z oszczędnościami.',
+      'Inwestowanie brzmi dla Ciebie jak coś trudnego albo nie dla Ciebie.',
+      'Chcesz mieć plan, a nie kolejne poczucie winy.',
+    ],
+    organizersLead: 'Dla organizatorek i organizatorów:',
+    organizersText:
+      'prowadzę prelekcje i warsztaty dla firm, uczelni, fundacji i kobiecych społeczności.',
+
+    // 3. Korzyści
+    benefitsTitle: 'Co zyskujesz',
+    benefits: [
       {
-        title: 'Wystąpienia i prelekcje',
-        text: 'Ciepłe, szczere wystąpienia o pieniądzach na konferencjach, w szkołach, na uczelniach i w kobiecych społecznościach.',
+        title: 'Zrozumienie zamiast żargonu',
+        text: 'Wyjaśniam inflację, procent składany czy IKE na przykładach z codziennego życia. Bez wykresów, przy których się zasypia.',
       },
       {
-        title: 'Warsztaty',
-        text: 'Praktyczne zajęcia o budżetowaniu, oszczędzaniu, podstawach inwestowania i zdrowym podejściu do pieniędzy.',
+        title: 'Plan zamiast notatek',
+        text: 'Po moich zajęciach wychodzisz z konkretem: wyliczoną poduszką bezpieczeństwa, ustawionym przelewem albo listą pytań przed pierwszą inwestycją.',
       },
       {
-        title: 'Współprace',
-        text: 'Partnerstwa z markami, organizacjami i twórcami, którzy chcą, by edukacja finansowa była dostępna dla każdego.',
+        title: 'Spokój zamiast stresu',
+        text: 'Rozmawiamy o pieniądzach w kobiecym gronie bez oceniania. Każda zaczyna z innego miejsca i każde miejsce jest dobre na start.',
       },
     ],
-    seeTopics: 'Zobacz tematy prelekcji i warsztatów',
-    interestsTitle: 'Poza finansami',
-    // Order must match the icons in HomePage.tsx: plane, code, book.
-    interests: [
+
+    // 4. O mnie w skrócie
+    aboutTitle: 'Cześć, jestem Kasia',
+    aboutText:
+      'Od pierwszej pensji odkładałam pieniądze, a i tak trochę za późno zrozumiałam, że samo oszczędzanie nie wystarczy. Dziś chcę być osobą, której mi wtedy zabrakło.',
+    aboutFacts: [
+      'inżynierka z wykształcenia',
+      'ponad 10 lat w IT, w korporacjach i start-upach',
+      'studia podyplomowe z Finansów Osobistych w SGH (2026)',
+      'prelegentka strefy Money Talks na Women in Tech Summit',
+    ],
+    readMoreAboutMe: 'Przeczytaj moją historię',
+
+    // 5. Darmowe narzędzia
+    toolsTitle: 'Darmowe narzędzia',
+    toolsIntro:
+      'Proste narzędzia, które pomogą Ci policzyć, zaplanować i zrozumieć. Wszystko liczy się w Twojej przeglądarce, a nikt poza Tobą nie widzi Twoich danych.',
+    toolsSoon: 'Wkrótce',
+    tools: [
       {
-        title: 'Podróże',
-        text: 'Zbieram miejsca, ludzi i historie — a każdą podróż planuję z budżetem.',
+        title: 'Tracker poduszki bezpieczeństwa',
+        text: 'Sprawdź, ile powinnaś mieć odłożone na czarną godzinę i ile Ci jeszcze brakuje.',
       },
       {
-        title: 'Nauka vibe codingu',
-        text: 'Tworzę małe projekty z pomocą AI i ciekawości. Ta strona jest jednym z nich.',
+        title: 'Generator planu oszczędzania',
+        text: 'Zamień cel, np. wakacje albo wkład własny, w kwotę do odkładania co miesiąc.',
       },
       {
-        title: 'Dużo czytam',
-        text: 'Zawsze jestem w trakcie jakiejś książki — od finansów osobistych po beletrystykę.',
+        title: 'Mini-słownik finansowy',
+        text: 'ETF, IKZE, dywersyfikacja wyjaśnione w jednym zdaniu.',
       },
     ],
-    ctaTitle: 'Planujesz wydarzenie lub warsztaty?',
+    toolsDisclaimer: 'Materiał edukacyjny, nie doradztwo finansowe.',
+
+    // 6. Opinie uczestniczek. Sekcja pojawia się na stronie dopiero,
+    // gdy lista nie jest pusta. Dodawaj tylko prawdziwe opinie, za zgodą
+    // autorki na publikację, np.:
+    // { quote: 'Treść opinii', name: 'Anna', context: 'warsztat „Trzech muszkieterów”' },
+    testimonialsTitle: 'Co mówią uczestniczki',
+    testimonials: [] as { quote: string; name: string; context: string }[],
+
+    // 7. Zaproszenie na prelekcję
+    ctaTitle: 'Zaproś mnie na prelekcję lub warsztat',
     ctaText:
-      'Chętnie o tym usłyszę. Napisz do mnie i sprawmy razem, żeby rozmowy o pieniądzach były trochę mniej straszne.',
+      'Organizujesz konferencję, dzień kobiet w firmie albo spotkanie dla studentek? Przygotuję wystąpienie dopasowane do Twojej publiczności, na scenie albo online.',
+    ctaTopicsLabel: 'Tematy',
+    ctaTopics: [
+      'Zarabiasz więcej, a pieniędzy wcale nie przybywa?',
+      'Trzech muszkieterów Twoich finansów',
+      'Oszczędzam i co dalej?',
+    ],
+    ctaCustomLead: 'Nie widzisz tematu, którego szukasz?',
+    ctaCustomText:
+      'Przygotuję też nowy temat dopasowany do potrzeb Twojej grupy.',
+    seeTopics: 'Zobacz tematy i FAQ',
   },
 
   about: {
