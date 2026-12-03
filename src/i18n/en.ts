@@ -60,55 +60,88 @@ export const en: Dictionary = {
 
   home: {
     eyebrow: 'Financial educator · Speaker',
-    titleLine1: "Hi, I'm Kasia.",
-    titleLine2: 'Your money bestie.',
+    title: 'Personal finance made simple',
     intro:
-      'I help young women feel confident and calm about money — through talks, workshops and honest conversations about financial education.',
-    invite: 'Invite me to speak',
-    moreAboutMe: 'More about me',
-    aboutTitle: 'About me',
-    aboutP1Before: "I'm a financial educator and speaker, known online as ",
-    aboutP1Highlight: 'Finansowa Bestie',
-    aboutP1After:
-      ' (“financial bestie”) — the friend who talks about money the way nobody did at school: openly, simply and without judgement.',
-    aboutP2:
-      'I believe financial independence starts with knowledge. My mission is to give young women the tools to budget, save, invest and make decisions that fit the life they want.',
-    readMoreAboutMe: 'Read more about me',
-    offersEyebrow: 'Open to collaboration',
-    offersTitle: "Let's teach young women about money — together.",
-    offers: [
+      'I help young women feel confident and calm about money. I explain money the way an older friend would, so you know what to do with your salary, your savings and your next pay rise.',
+    invite: 'Invite me',
+    toolsButton: 'Free tools',
+
+    audienceTitle: "Who I'm for",
+    audienceIntro:
+      'For women who are doing well at work and in life, but would finally like to feel on solid ground when it comes to money.',
+    audience: [
+      "You're earning more and more, but your bank account doesn't show it.",
+      "You're saving, but you don't know if it's enough or what to do next with your savings.",
+      'Investing sounds difficult to you, or like something that isn’t for you.',
+      'You want a plan, not another dose of guilt.',
+    ],
+    organizersLead: 'For event organisers:',
+    organizersText:
+      'I run talks and workshops for companies, universities, foundations and women’s communities.',
+
+    benefitsTitle: 'What you get',
+    benefits: [
       {
-        title: 'Talks and presentations',
-        text: "Warm, honest talks about money at conferences, schools, universities and women's communities.",
+        title: 'Understanding instead of jargon',
+        text: 'I explain inflation, compound interest and retirement accounts with everyday examples. No charts that put you to sleep.',
       },
       {
-        title: 'Workshops',
-        text: 'Hands-on sessions on budgeting, saving, investing basics and a healthy relationship with money.',
+        title: 'A plan instead of notes',
+        text: 'You leave my sessions with something concrete: a calculated safety cushion, an automatic transfer set up, or a list of questions to ask before your first investment.',
       },
       {
-        title: 'Collaborations',
-        text: 'Partnerships with brands, organisations and creators who want financial education to be accessible to everyone.',
+        title: 'Calm instead of stress',
+        text: 'We talk about money among women, without judgement. Everyone starts from a different place, and every place is a good place to start.',
       },
     ],
-    seeTopics: 'See talk and workshop topics',
-    interestsTitle: 'Beyond finance',
-    interests: [
+
+    aboutTitle: "Hi, I'm Kasia",
+    aboutText:
+      "I set money aside from my very first paycheck, and still realised a little too late that saving alone isn't enough. Today I want to be the person I was missing back then.",
+    aboutFacts: [
+      'an engineer by training',
+      'more than 10 years in IT, in corporations and start-ups',
+      'postgraduate studies in Personal Finance at SGH Warsaw School of Economics (2026)',
+      'speaker in the Money Talks zone at Women in Tech Summit',
+    ],
+    readMoreAboutMe: 'Read my story',
+
+    toolsTitle: 'Free tools',
+    toolsIntro:
+      'Simple tools to help you calculate, plan and understand. Everything is calculated in your browser, and nobody but you sees your data.',
+    toolsSoon: 'Coming soon',
+    tools: [
       {
-        title: 'Travel',
-        text: 'I collect places, people and stories — and I plan every trip with a budget.',
+        title: 'Safety cushion tracker',
+        text: 'See how much you should have set aside for a rainy day and how much you still need.',
       },
       {
-        title: 'Learning vibe coding',
-        text: 'I build small projects with the help of AI and curiosity. This website is one of them.',
+        title: 'Savings plan generator',
+        text: 'Turn a goal, like a holiday or a down payment, into a monthly amount to set aside.',
       },
       {
-        title: 'Reading a lot',
-        text: "I'm always in the middle of a book — from personal finance to fiction.",
+        title: 'Mini money glossary',
+        text: 'ETFs, retirement accounts and diversification explained in one sentence each.',
       },
     ],
-    ctaTitle: 'Planning an event or a workshop?',
+    toolsDisclaimer: 'Educational material, not financial advice.',
+
+    testimonialsTitle: 'What participants say',
+    testimonials: [],
+
+    ctaTitle: 'Invite me to give a talk or workshop',
     ctaText:
-      "I'd love to hear about it. Write to me and let's make conversations about money a little less scary — together.",
+      "Organising a conference, a women's day at your company or a meet-up for students? I'll prepare a session tailored to your audience, on stage or online.",
+    ctaTopicsLabel: 'Topics',
+    ctaTopics: [
+      "Earning more, but your money isn't growing?",
+      'The Three Musketeers of Your Finances',
+      "I'm saving — now what?",
+    ],
+    ctaCustomLead: "Don't see the topic you're looking for?",
+    ctaCustomText:
+      "I can also prepare a new topic tailored to your group's needs.",
+    seeTopics: 'See topics and FAQ',
   },
 
   about: {
