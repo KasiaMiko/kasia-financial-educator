@@ -58,7 +58,10 @@ export function ContactDialog({ trigger }: { trigger: ReactNode }) {
       }}
     >
       <DialogTrigger asChild>{trigger}</DialogTrigger>
-      <DialogContent className="border-poszetka bg-krem sm:max-w-md">
+      <DialogContent
+        className="border-poszetka bg-krem sm:max-w-md"
+        closeLabel={t.close}
+      >
         <DialogHeader>
           <DialogTitle className="font-display text-3xl leading-[1.15] font-extrabold tracking-[-0.02em] text-granat">
             {t.title}

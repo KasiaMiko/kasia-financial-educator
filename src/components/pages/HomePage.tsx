@@ -24,8 +24,7 @@ export function HomePage() {
         <section className="mx-auto max-w-content px-6 pt-16 pb-24 sm:pt-24 sm:pb-32">
           <p className="mb-6 etykieta text-morski">{t.eyebrow}</p>
           <h1 className="font-display text-5xl leading-[0.95] font-extrabold tracking-[-0.03em] sm:text-6xl lg:text-[76px]">
-            {t.titleLine1}
-            <br />
+            {t.titleLine1} <br />
             <span className="text-morski italic">{t.titleLine2}</span>
           </h1>
           <p className="mt-8 max-w-reading text-lg leading-relaxed">
